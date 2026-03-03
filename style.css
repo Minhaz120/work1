@@ -9,4 +9,9 @@
     height: 400px;
     border-radius: 20px;
     margin: 100px auto;
+    color: rgb(219, 5, 173);
+    background-image: url(photo.jpg) ;
+    background-size: cover;
+  background-position: center;
 }
+
